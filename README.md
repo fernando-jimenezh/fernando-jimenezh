@@ -5,11 +5,11 @@
 <h1 align="center">Lenin Fernando Jiménez Herrera</h1>
 
 <p align="center">
-  <strong>Analista SOC N1-N2 | SIEM | Security Monitoring | Threat Hunting | Security Automation | AI-assisted Security Operations | Infraestructura TI</strong>
+  <strong>Cybersecurity Engineer | IT Infrastructure | Defensive Security</strong>
 </p>
 
 <p align="center">
-  Profesional de Tecnologías de la Información con más de 15 años de experiencia en infraestructura, sistemas, redes y soporte, actualmente especializado en ciberseguridad defensiva mediante experiencia práctica documentada en laboratorio propio.
+  Profesional de Tecnologías de la Información con más de 15 años de experiencia en infraestructura, sistemas, redes y soporte. Mi enfoque actual es la ingeniería de ciberseguridad, con orientación técnica a la protección de infraestructura y las operaciones defensivas.
 </p>
 
 <p align="center">
@@ -23,15 +23,17 @@
 
 ## Perfil profesional
 
-Mi experiencia combina una base consolidada en **infraestructura TI** con práctica aplicada en **Security Operations**, **SIEM**, **Threat Hunting**, **Detection Engineering**, **gestión de vulnerabilidades**, **Security Automation** y análisis de eventos de seguridad.
+Mi trayectoria combina infraestructura TI, sistemas y redes con actividades de seguridad técnica: administración y validación de controles, seguridad perimetral, monitoreo y análisis de eventos. Complemento esta experiencia con práctica de laboratorio en SIEM, detección, Threat Hunting y automatización de seguridad.
 
 También he desarrollado experiencia práctica en la implementación de **IA local aplicada a operaciones técnicas**, incluyendo despliegue de modelos LLM, integración mediante APIs y agentes, ejecución controlada de herramientas, procesamiento determinístico de resultados y diseño de flujos donde la IA interpreta y orquesta sin disponer de acceso irrestricto al sistema operativo.
 
 Trabajo con una metodología orientada a evidencia: generar o recolectar telemetría, validar detecciones, correlacionar eventos, documentar hallazgos y mantener conclusiones separadas de las suposiciones.
 
-Actualmente busco continuar desarrollándome en posiciones relacionadas con **SOC N1-N2, SIEM, Blue Team, Security Monitoring y Security Automation**, aprovechando la experiencia previa en operación e infraestructura tecnológica.
+Mi orientación profesional actual es la **ingeniería de ciberseguridad**. A futuro, busco profundizar en **arquitectura de ciberseguridad**, incorporando metodologías de diseño seguro, análisis de requisitos y evaluación de riesgos, con conocimientos complementarios en gobierno, riesgo y cumplimiento (GRC).
 
-## Competencias principales
+## Competencias técnicas
+
+Las siguientes capacidades reúnen experiencia en infraestructura y práctica técnica de laboratorio; no todas corresponden a experiencia productiva.
 
 | Dominio | Experiencia práctica |
 |---|---|
@@ -106,7 +108,7 @@ Investigaciones de PowerShell, LOLBins y comandos de discovery utilizando consul
 
 ## Portafolio técnico
 
-El repositorio **Cybersecurity-Portfolio** concentra la evidencia práctica: laboratorios, investigaciones, validación de detecciones, Threat Hunting, casos de estudio, automatización e integración de IA aplicada a operaciones de seguridad.
+El repositorio **Cybersecurity-Portfolio** reúne evidencia de laboratorio: implementación y validación de controles, investigaciones defensivas, casos de estudio y automatización aplicada a operaciones de seguridad. Su evolución hacia arquitectura se documentará diferenciando diseños conceptuales de implementaciones verificadas.
 
 <p align="center">
   <strong><a href="https://github.com/fernando-jimenezh/Cybersecurity-Portfolio">Explorar Cybersecurity Portfolio →</a></strong>
@@ -117,6 +119,5 @@ El repositorio **Cybersecurity-Portfolio** concentra la evidencia práctica: lab
 <p align="center">
   <a href="CV/Lenin_Fernando_Jimenez_Herrera_CV.pdf">CV</a> ·
   <a href="https://www.linkedin.com/in/lenin-fernando-jiménez-7750aa2b0">LinkedIn</a> ·
-  <a href="https://www.credly.com/users/lenin-fernando-jimenez-herrera/badges">Credly</a> ·
-  <a href="mailto:lenin_fer3@hotmail.com">Email</a>
+  <a href="https://www.credly.com/users/lenin-fernando-jimenez-herrera/badges">Credly</a>
 </p>
