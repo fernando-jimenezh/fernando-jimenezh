@@ -4,96 +4,46 @@
 
 <h1 align="center">Lenin Fernando Jiménez Herrera</h1>
 
-<p align="center">
-  <strong>Cybersecurity Engineer | IT Infrastructure | Defensive Security</strong>
-</p>
+<p align="center"><strong>Cybersecurity Engineer | IT Infrastructure | Defensive Security</strong></p>
+
+<p align="center">Trayectoria profesional en TI desde 2011.</p>
 
 <p align="center">
-  Profesional de Tecnologías de la Información con más de 15 años de experiencia en infraestructura, sistemas, redes y soporte. Mi enfoque actual es la ingeniería de ciberseguridad, con orientación técnica a la protección de infraestructura y las operaciones defensivas.
+  <a href="https://github.com/fernando-jimenezh/Cybersecurity-Portfolio">Portafolio técnico</a> ·
+  <a href="https://www.linkedin.com/in/lenin-fernando-jiménez-7750aa2b0">LinkedIn</a> ·
+  <a href="https://www.credly.com/users/lenin-fernando-jimenez-herrera/badges">Credly</a>
 </p>
-
-<p align="center">
-  <a href="https://github.com/fernando-jimenezh/Cybersecurity-Portfolio"><strong>Portafolio técnico</strong></a> ·
-  <a href="CV/Lenin_Fernando_Jimenez_Herrera_CV.pdf"><strong>CV</strong></a> ·
-  <a href="https://www.linkedin.com/in/lenin-fernando-jiménez-7750aa2b0"><strong>LinkedIn</strong></a> ·
-  <a href="https://www.credly.com/users/lenin-fernando-jimenez-herrera/badges"><strong>Credly</strong></a>
-</p>
-
----
 
 ## Perfil profesional
 
-Mi trayectoria combina infraestructura TI, sistemas y redes con actividades de seguridad técnica: administración y validación de controles, seguridad perimetral, monitoreo y análisis de eventos. Complemento esta experiencia con práctica de laboratorio en SIEM, detección, Threat Hunting y automatización de seguridad.
+Profesional de Tecnologías de la Información con trayectoria desde 2011 en infraestructura, sistemas, redes y soporte. Mi enfoque actual es la ingeniería de ciberseguridad, particularmente la protección de infraestructura, implementación y validación de controles técnicos, seguridad perimetral y monitoreo.
 
-También he desarrollado experiencia práctica en la implementación de **IA local aplicada a operaciones técnicas**, incluyendo despliegue de modelos LLM, integración mediante APIs y agentes, ejecución controlada de herramientas, procesamiento determinístico de resultados y diseño de flujos donde la IA interpreta y orquesta sin disponer de acceso irrestricto al sistema operativo.
+Complemento la experiencia profesional con laboratorios propios de seguridad defensiva, SIEM, análisis de eventos, validación de detecciones y automatización técnica. Trabajo con evidencia, alcance definido y documentación de resultados y limitaciones.
 
-Trabajo con una metodología orientada a evidencia: generar o recolectar telemetría, validar detecciones, correlacionar eventos, documentar hallazgos y mantener conclusiones separadas de las suposiciones.
+Mi objetivo de desarrollo profesional es la arquitectura de ciberseguridad: análisis de requisitos, diseño seguro, evaluación de alternativas y decisiones técnicas, complementado por conocimientos de gobierno, riesgo y cumplimiento (GRC).
 
-Mi orientación profesional actual es la **ingeniería de ciberseguridad**. A futuro, busco profundizar en **arquitectura de ciberseguridad**, incorporando metodologías de diseño seguro, análisis de requisitos y evaluación de riesgos, con conocimientos complementarios en gobierno, riesgo y cumplimiento (GRC).
+## Áreas técnicas
 
-## Competencias técnicas
-
-Las siguientes capacidades reúnen experiencia en infraestructura y práctica técnica de laboratorio; no todas corresponden a experiencia productiva.
-
-| Dominio | Experiencia práctica |
+| Área | Enfoque |
 |---|---|
-| **Security Operations** | Security Monitoring, Alert Triage, Event Analysis, Log Analysis, investigación inicial |
-| **SIEM** | Wazuh, integración de telemetría, agentes, rulesets, validación de alertas y tuning |
-| **Threat Hunting** | Hunting basado en hipótesis, PowerShell, LOLBins, Windows Discovery, correlación de actividad |
-| **Detection Engineering** | Validación de reglas nativas, análisis de lógica de detección, Sigma, MITRE ATT&CK |
-| **Security Automation** | Automatización de tareas, ejecución controlada de herramientas, APIs, agentes y procesamiento estructurado de resultados |
-| **AI-assisted Security Operations** | LLM local, Ollama, Open WebUI, integración de modelos, agentes, APIs, tool orchestration y controles de ejecución |
-| **Windows / Linux Security** | Sysmon, Event Logs, auditd, administración y análisis de telemetría |
-| **Infraestructura** | Windows, Linux, Active Directory, virtualización, redes, Microsoft 365 / Entra ID |
-| **Network & Security** | FortiGate, Syslog, API, WireGuard, análisis de tráfico y conectividad |
-| **Vulnerability Management** | Discovery, scanning, validación técnica, priorización y documentación de hallazgos |
+| Infraestructura TI | Sistemas Windows/Linux, redes, virtualización y administración de plataformas |
+| Ingeniería de ciberseguridad | Seguridad perimetral, controles, monitoreo y validación técnica |
+| Seguridad defensiva | SIEM, análisis de eventos, detección y hunting en laboratorio |
+| Automatización | APIs, ejecución controlada y procesamiento estructurado de resultados en laboratorio |
 
-## Experiencia práctica destacada
+La experiencia productiva y los ejercicios de laboratorio se distinguen expresamente. La arquitectura y GRC se presentan como líneas de desarrollo, no como cargos ni certificaciones obtenidas.
 
-El portafolio técnico contiene investigaciones y proyectos desarrollados en un **laboratorio propio y controlado**, utilizando telemetría real y resultados obtenidos durante pruebas técnicas.
+## Portafolio técnico
 
-### AI-assisted Security Operations
+El [Cybersecurity Portfolio](https://github.com/fernando-jimenezh/Cybersecurity-Portfolio) reúne documentación técnica, proyectos de laboratorio y estudios de diseño.
 
-Diseño e implementación de un laboratorio privado de IA orientado a operaciones técnicas y de seguridad.
-
-- Despliegue de un LLM local mediante Ollama.
-- Integración de una interfaz Web para interacción con el modelo.
-- Diseño de agentes y APIs para conectar lenguaje natural con herramientas técnicas autorizadas.
-- Separación entre razonamiento del modelo y ejecución real de comandos.
-- Uso de allowlists, validación de parámetros, timeouts y auditoría.
-- Procesamiento determinístico de resultados antes de su interpretación por el LLM.
-- Validación end-to-end de una acción técnica ejecutada desde la capa de IA sobre un runner Linux controlado.
-
-**[Ver proyecto de IA aplicada a Security Operations](https://github.com/fernando-jimenezh/Cybersecurity-Portfolio/tree/main/Projects/AI-Security-Automation)**
-
-### PowerShell EncodedCommand — investigación completa
-
-Caso que relaciona análisis Windows, validación de detección, Threat Hunting y MITRE ATT&CK.
-
-- Sysmon Event ID 1 y análisis de procesos.
-- Validación de Wazuh Rule 92057.
-- Análisis de la cadena interna de procesamiento del ruleset.
-- Hunting sobre ejecuciones PowerShell y `EncodedCommand`.
-- Correlación de endpoint, usuario, proceso padre y línea de comandos.
-- MITRE ATT&CK T1059.001.
-
-**[Ver caso CS-001](https://github.com/fernando-jimenezh/Cybersecurity-Portfolio/blob/main/Projects/Case-Studies/CS-001-Investigation-PowerShell-EncodedCommand.md)**
-
-### Windows Discovery & Command Execution
-
-Investigaciones orientadas a identificar y contextualizar actividad de línea de comandos, enumeración y comportamiento potencialmente sospechoso en Windows.
-
-**[Ver investigaciones Windows](https://github.com/fernando-jimenezh/Cybersecurity-Portfolio/tree/main/Projects/Windows-Investigations)**
-
-### Threat Hunting
-
-Investigaciones de PowerShell, LOLBins y comandos de discovery utilizando consultas sobre la telemetría almacenada en el SIEM.
-
-**[Ver Threat Hunting Reports](https://github.com/fernando-jimenezh/Cybersecurity-Portfolio/tree/main/Projects/Threat-Hunting-Reports)**
-
-## Tecnologías
-
-`Wazuh` · `Sysmon` · `Suricata` · `Sigma` · `MITRE ATT&CK` · `Windows` · `Linux` · `Kali Linux` · `PowerShell` · `Bash` · `Microsoft 365` · `Entra ID` · `Active Directory` · `FortiGate` · `Ollama` · `Open WebUI` · `Local LLM` · `REST API` · `Git` · `GitHub`
+| Área | Evidencia |
+|---|---|
+| Ingeniería de seguridad | [Índice de ingeniería](https://github.com/fernando-jimenezh/Cybersecurity-Portfolio/tree/main/Security-Engineering) |
+| Monitoreo y detección | [Laboratorios](https://github.com/fernando-jimenezh/Cybersecurity-Portfolio/tree/main/Labs) y [casos](https://github.com/fernando-jimenezh/Cybersecurity-Portfolio/tree/main/Projects/Case-Studies) |
+| Automatización segura | [AI-001](https://github.com/fernando-jimenezh/Cybersecurity-Portfolio/tree/main/Projects/AI-Security-Automation) |
+| Arquitectura (en desarrollo) | [Estudios de diseño](https://github.com/fernando-jimenezh/Cybersecurity-Portfolio/tree/main/Security-Architecture) |
+| GRC (complementario) | [Metodología de referencia](https://github.com/fernando-jimenezh/Cybersecurity-Portfolio/tree/main/Governance-Risk-Compliance) |
 
 ## Formación y credenciales
 
@@ -104,20 +54,12 @@ Investigaciones de PowerShell, LOLBins y comandos de discovery utilizando consul
 - Fortinet Certified Associate in Cybersecurity.
 - Cisco Networking Academy — Junior Cybersecurity Analyst Career Path y formación complementaria en networking y ciberseguridad.
 
-**[Ver credenciales verificables en Credly](https://www.credly.com/users/lenin-fernando-jimenez-herrera/badges)**
-
-## Portafolio técnico
-
-El repositorio **Cybersecurity-Portfolio** reúne evidencia de laboratorio: implementación y validación de controles, investigaciones defensivas, casos de estudio y automatización aplicada a operaciones de seguridad. Su evolución hacia arquitectura se documentará diferenciando diseños conceptuales de implementaciones verificadas.
-
-<p align="center">
-  <strong><a href="https://github.com/fernando-jimenezh/Cybersecurity-Portfolio">Explorar Cybersecurity Portfolio →</a></strong>
-</p>
+[Consultar credenciales en Credly](https://www.credly.com/users/lenin-fernando-jimenez-herrera/badges).
 
 ---
 
 <p align="center">
-  <a href="CV/Lenin_Fernando_Jimenez_Herrera_CV.pdf">CV</a> ·
+  <a href="https://github.com/fernando-jimenezh/Cybersecurity-Portfolio">Portafolio</a> ·
   <a href="https://www.linkedin.com/in/lenin-fernando-jiménez-7750aa2b0">LinkedIn</a> ·
   <a href="https://www.credly.com/users/lenin-fernando-jimenez-herrera/badges">Credly</a>
 </p>
